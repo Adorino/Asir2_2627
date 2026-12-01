@@ -1,9 +1,11 @@
 from turtle import *
-speed(60)
+speed(20)
 # 1. BASE ROJA COMPLETA (Cuerpo)
 fillcolor("red")
 begin_fill()
 forward(150)
+
+
 right(90)
 forward(180)
 right(90)
@@ -73,16 +75,16 @@ forward(30)
 right(45)
 forward(70)
 left(45)
-forward(70)
+forward(10)
 end_fill()
-forward(70)
+forward(25)
 
 
 
 
 # 6. MANGA IZQUIERDA (Base roja + punta negra)
-right(140)
-forward(185)
+left(45)
+forward(150)
 left(45)
 fillcolor("red")
 begin_fill()
@@ -97,6 +99,7 @@ left(135)
 end_fill()
 
 forward(35)
+
 fillcolor("black")
 begin_fill()
 forward(30)
@@ -106,12 +109,20 @@ left(135)
 forward(30)
 left(45)
 forward(70)
+right(45)
+forward(35)
 left(135)
 end_fill()
+
 # 7. CUELLO
 right(180)
-forward(85)
+forward(50)
 right(90)
+fillcolor("white")
+begin_fill()
+
 circle(25, 180)
+end_fill()
+
 done()
 
