@@ -11,8 +11,16 @@ Se va a trabajar con comandos SQL para instalar PostgreSQL, crear tablas, gestio
 ## 1. Instalación de PostgreSQL en Linux
 
 1. Actualiza los repositorios del sistema e instala PostgreSQL.
-2. Inicia el servicio de PostgreSQL y configura el servicio para que se inicie automáticamente cada vez que se arranque el sistema.
-3. Cambia al usuario `postgres` y abre la consola de PostgreSQL.
+
+<img width="661" height="523" alt="image" src="https://github.com/user-attachments/assets/cfa3ec29-6d16-4185-9212-c3fbc6d8c76c" />
+
+3. Inicia el servicio de PostgreSQL y configura el servicio para que se inicie automáticamente cada vez que se arranque el sistema.
+
+<img width="669" height="234" alt="image" src="https://github.com/user-attachments/assets/a663d717-d2af-4fc3-b448-18f8f82b4694" />
+
+4. Cambia al usuario `postgres` y abre la consola de PostgreSQL.
+
+<img width="475" height="96" alt="image" src="https://github.com/user-attachments/assets/bd96a812-82e0-4bdf-849d-b595c36864d8" />
 
 ## 2. Creación de la base de datos y tablas
 
@@ -20,6 +28,8 @@ Se va a trabajar con comandos SQL para instalar PostgreSQL, crear tablas, gestio
 
 1. Conéctate a la consola de PostgreSQL como el usuario `postgres`.
 2. Crea una base de datos llamada `EquitacionSuave` y conéctate a ella.
+
+<img width="598" height="166" alt="image" src="https://github.com/user-attachments/assets/091653b3-f400-401b-8174-b8ea7d6ad44a" />
 
 ### Paso 2: crear las tablas principales
 
@@ -29,6 +39,7 @@ Se va a trabajar con comandos SQL para instalar PostgreSQL, crear tablas, gestio
    - `apellido`: el apellido del jinete.
    - `categoria`: una cadena que representa el nivel de habilidad (e.g., Avanzado, Intermedio, Principiante).
    - `experiencia_años`: un número entero que indica los años de experiencia.
+
 2. Crea una tabla llamada `caballos` que incluya los siguientes campos:
    - `id`: un identificador único autoincrementado para cada caballo.
    - `nombre`: el nombre del caballo.
@@ -36,13 +47,23 @@ Se va a trabajar con comandos SQL para instalar PostgreSQL, crear tablas, gestio
    - `edad`: un número entero que representa la edad del caballo.
    - `jinete_id`: una referencia al `id` de la tabla `jinetes`, para indicar quién es el jinete actual del caballo.
 
+<img width="670" height="281" alt="image" src="https://github.com/user-attachments/assets/25cf7d65-fa42-459e-ac09-ab9551a660a4" />
+
 ## 3. Gestión de usuarios y roles
 
 ### Ejercicio 1: crear usuarios con distintos niveles de permisos
 
 1. Crea un usuario `admin_equitacion` con permisos para iniciar sesión en PostgreSQL y con la capacidad de crear bases de datos.
-2. Crea un usuario `user_consultas` que solo pueda realizar consultas en la base de datos.
-3. Crea un usuario `user_lectura` que pueda ver datos en la base de datos pero no modificarlos.
+
+<img width="671" height="149" alt="image" src="https://github.com/user-attachments/assets/63a46bdc-cf01-4152-b66c-4bfd96d5fb67" />
+
+3. Crea un usuario `user_consultas` que solo pueda realizar consultas en la base de datos.
+
+<img width="668" height="161" alt="image" src="https://github.com/user-attachments/assets/e66d000c-f07c-46ef-9519-84b21f6a70d8" />
+
+4. Crea un usuario `user_lectura` que pueda ver datos en la base de datos pero no modificarlos.
+
+<img width="650" height="160" alt="image" src="https://github.com/user-attachments/assets/f1a6a419-c08f-4d27-bd7d-8af01bbbb332" />
 
 ### Ejercicio 2: asignar permisos
 
@@ -51,28 +72,55 @@ Se va a trabajar con comandos SQL para instalar PostgreSQL, crear tablas, gestio
 3. Configura permisos para `user_lectura` para que solo pueda ver datos y no modificarlos en ambas tablas.
 4. Da permisos completos (SELECT, INSERT, UPDATE, DELETE) al usuario `admin_equitacion` en las tablas `jinetes` y `caballos`.
 
+<img width="670" height="191" alt="image" src="https://github.com/user-attachments/assets/d4dbd68b-aae1-4d00-8942-477f48d99c18" />
+
+<img width="789" height="150" alt="image" src="https://github.com/user-attachments/assets/7c78cc25-57ee-4e46-9e8e-6d2c88f0df4f" />
+
 ## 4. Inserción de datos en las tablas
 
 1. Inserta varios registros en la tabla `jinetes` con diferentes valores de nombres, apellidos, categorías y años de experiencia.
 2. Inserta varios registros en la tabla `caballos`, especificando el nombre, raza, edad, y el `jinete_id` correspondiente.
 
+<img width="684" height="195" alt="image" src="https://github.com/user-attachments/assets/16793514-e74e-4fd4-99d5-24c0c9bd9792" />
+
+<img width="559" height="316" alt="image" src="https://github.com/user-attachments/assets/2ca65a26-d0ba-49c7-811f-cb94bd88f510" />
+
 ## 5. Consultas de datos
 
 1. Realiza una consulta para obtener todos los registros de la tabla `jinetes`.
-2. Realiza una consulta que muestre solo los jinetes con más de dos años de experiencia.
-3. Realiza una consulta para obtener los nombres de los caballos junto con los nombres de sus respectivos jinetes.
+
+<img width="556" height="147" alt="image" src="https://github.com/user-attachments/assets/f1a62b88-42ac-4dbe-8805-d4a0c9f1f140" />
+
+3. Realiza una consulta que muestre solo los jinetes con más de dos años de experiencia.
+
+<img width="607" height="127" alt="image" src="https://github.com/user-attachments/assets/9e36bc12-863b-40ab-ba5f-1a315d2c2d0c" />
+
+5. Realiza una consulta para obtener los nombres de los caballos junto con los nombres de sus respectivos jinetes.
+
+Fallaba porque tenia que usar '; para salir de un comando que no se había terminado de ejecutar.
+
+<img width="543" height="358" alt="image" src="https://github.com/user-attachments/assets/4a729f94-a1e3-4961-9fce-119196119558" />
 
 ## 6. Actualización y eliminación de datos
 
 1. Realiza una actualización en la tabla `jinetes` para cambiar la categoría de un jinete.
 2. Realiza una eliminación en la tabla `jinetes` para borrar un registro específico.
 
+<img width="631" height="367" alt="image" src="https://github.com/user-attachments/assets/92edd7f4-ec4e-4b19-89df-1a7b3cc7b8d2" />
+
+Este era el valor anterior.
+
+<img width="532" height="162" alt="image" src="https://github.com/user-attachments/assets/5e1c4c41-ac76-4e35-868b-b61aa96f3cb9" />
+
 ## 7. Uso de pgAdmin para administración visual
 
 ### Paso 1: acceso a pgAdmin y conexión al servidor PostgreSQL
 
 1. Abre pgAdmin y conéctate al servidor PostgreSQL usando las credenciales de `postgres`.
-2. Verifica la conexión y accede a la lista de bases de datos.
+
+Para instalarlo, primero se tendrá que actualizar los repositorios, usar sudo apr update, y por ultimo usar el comando de sudo apt install pgadmin4-desktop para comenzar la instalación.
+
+3. Verifica la conexión y accede a la lista de bases de datos.
 
 ### Paso 2: crear la base de datos EquitacionSuave
 
