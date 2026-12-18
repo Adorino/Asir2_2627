@@ -172,33 +172,94 @@ Como ya existe una con ese nombre, le puse un 2.
 
 <img width="471" height="590" alt="image" src="https://github.com/user-attachments/assets/51bf263b-aa1c-4ae2-8d0e-54669ff8a418" />
 
+<img width="680" height="617" alt="image" src="https://github.com/user-attachments/assets/ed5228c4-d3d9-423c-a288-e39304a97f5b" />
+
+<img width="854" height="521" alt="image" src="https://github.com/user-attachments/assets/820dac07-5ecc-4251-9e06-42e21fee6fba" />
+
+<img width="870" height="536" alt="image" src="https://github.com/user-attachments/assets/6f9a28ef-1057-46cd-b29f-d08c76337f72" />
+
+<img width="863" height="470" alt="image" src="https://github.com/user-attachments/assets/08a5789f-1da5-4120-96b3-762db18ed9cc" />
+
+<img width="1015" height="555" alt="image" src="https://github.com/user-attachments/assets/f338c7c5-9be5-43df-87b8-90d8205847df" />
 
 ### Paso 5: crear y administrar usuarios y roles en pgAdmin
 
 1. En Login/Group Roles de pgAdmin, crea los usuarios `admin_equitacion`, `user_consultas` y `user_lectura`.
-2. Asigna los permisos correspondientes a cada usuario en las tablas `jinetes` y `caballos` usando la interfaz gráfica de pgAdmin.
+
+<img width="667" height="601" alt="image" src="https://github.com/user-attachments/assets/04789f50-b5ed-4a44-8913-19dca4e0cc38" />
+
+<img width="678" height="592" alt="image" src="https://github.com/user-attachments/assets/0a525728-3366-48d8-914a-c806bbd86c44" />
+
+<img width="675" height="489" alt="image" src="https://github.com/user-attachments/assets/d275499a-96df-4039-b8a0-46ff91565089" />
+
+<img width="657" height="429" alt="image" src="https://github.com/user-attachments/assets/775f1fac-8fbf-4d0f-8a9f-8d574abaf83d" />
+
+<img width="673" height="443" alt="image" src="https://github.com/user-attachments/assets/1a4f511e-0eca-425d-aaba-e92818523bb0" />
+
+<img width="600" height="333" alt="image" src="https://github.com/user-attachments/assets/fcdd6ba2-1efa-4e53-80ed-68f9da0d18ab" />
+
+<img width="638" height="407" alt="image" src="https://github.com/user-attachments/assets/35bb376f-3d17-45af-8d92-87e58bcf2801" />
+
+3. Asigna los permisos correspondientes a cada usuario en las tablas `jinetes` y `caballos` usando la interfaz gráfica de pgAdmin.
+
+<img width="438" height="522" alt="image" src="https://github.com/user-attachments/assets/87d331c2-95d9-43ba-a808-a552151fdefd" />
+
+<img width="598" height="570" alt="image" src="https://github.com/user-attachments/assets/14f4806e-e56a-4e3a-8acb-329d44ede880" />
+
+<img width="661" height="578" alt="image" src="https://github.com/user-attachments/assets/ab227897-e0bb-47a2-9c61-596bd81f38eb" />
+
+<img width="642" height="527" alt="image" src="https://github.com/user-attachments/assets/36b3602c-d724-4fc6-9f9a-3095ce8d4b7e" />
+
+<img width="650" height="463" alt="image" src="https://github.com/user-attachments/assets/0f080a0d-8c03-4c93-80cb-311027a1abac" />
+
+<img width="640" height="522" alt="image" src="https://github.com/user-attachments/assets/1c1c3de4-30d3-4f77-b9ef-9ae290ee63cd" />
+
+<img width="665" height="430" alt="image" src="https://github.com/user-attachments/assets/e37a9077-34a5-48d0-b9cb-2715047eeabe" />
 
 ## 8. Características avanzadas de PostgreSQL
 
 ### Ejercicio 1: uso de JSON en la tabla jinetes
 
 1. Añade una columna llamada `detalles_competencias` de tipo JSON en la tabla `jinetes`.
-2. Inserta un nuevo registro en la tabla `jinetes` y utiliza la columna `detalles_competencias` para almacenar datos en formato JSON que incluyan las competencias y el número de victorias del jinete.
+
+<img width="675" height="616" alt="image" src="https://github.com/user-attachments/assets/c1286e43-11c5-44b3-b591-e9856948284c" />
+
+<img width="1362" height="640" alt="image" src="https://github.com/user-attachments/assets/52295ed1-ef63-4093-a9e3-13f19ad9eacc" />
+
+<img width="1031" height="399" alt="image" src="https://github.com/user-attachments/assets/1ef506e1-d790-428a-b18c-de0e950deb51" />
+
+<img width="1003" height="447" alt="image" src="https://github.com/user-attachments/assets/926395bd-c6cf-471d-9d60-638285b63436" />
+
+3. Inserta un nuevo registro en la tabla `jinetes` y utiliza la columna `detalles_competencias` para almacenar datos en formato JSON que incluyan las competencias y el número de victorias del jinete.
 
 ### Ejercicio 2: uso de arreglos (ARRAYS) para certificaciones
 
 1. Añade una columna `certificaciones` de tipo ARRAY en la tabla `jinetes`.
-2. Actualiza uno de los registros en `jinetes` para almacenar múltiples certificaciones en la columna `certificaciones`.
+
+3. Actualiza uno de los registros en `jinetes` para almacenar múltiples certificaciones en la columna `certificaciones`.
+
+<img width="811" height="479" alt="image" src="https://github.com/user-attachments/assets/87340e6b-4d82-4fe6-82cc-34e04d9223b4" />
+
 
 ### Ejercicio 3: creación de vistas materializadas
 
 1. Crea una vista materializada llamada `vista_jinetes_avanzados` que contenga los registros de jinetes cuya categoría sea Avanzado.
 2. Realiza una operación para actualizar los datos de la vista materializada.
 
+<img width="576" height="176" alt="image" src="https://github.com/user-attachments/assets/ff43bb5f-4dc4-4e84-aae5-6eebbc92fc6c" />
+
+<img width="960" height="520" alt="image" src="https://github.com/user-attachments/assets/c6229d07-475e-474a-9252-7863581cdbd2" />
+
 ### Ejercicio 4: herencia en tablas para gestionar equipos de equitación
 
 1. Crea una tabla base llamada `equipo_base` con los campos `id`, `nombre` y `tipo`.
 2. Crea una tabla heredada llamada `equipo_de_salto` que extienda `equipo_base` y añada un campo `altura_maxima` para especificar la altura máxima permitida del equipo.
 3. Inserta un registro en la tabla `equipo_de_salto`.
+
+<img width="732" height="382" alt="image" src="https://github.com/user-attachments/assets/0cec49e5-8411-4a2c-885e-8e625c9dec64" />
+
+<img width="773" height="532" alt="image" src="https://github.com/user-attachments/assets/89e50ddf-92cc-40f7-a295-56caacaba944" />
+
+
 
 **FIN ENUNCIADO**
