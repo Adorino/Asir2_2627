@@ -118,22 +118,60 @@ Este era el valor anterior.
 
 1. Abre pgAdmin y conéctate al servidor PostgreSQL usando las credenciales de `postgres`.
 
+Lo instalamos con sudo apt install pgadmin4-desktop.
+
+<img width="675" height="591" alt="image" src="https://github.com/user-attachments/assets/17776001-127b-4146-89a3-1162475b653c" />
+
 Para instalarlo, primero se tendrá que actualizar los repositorios, usar sudo apr update, y por ultimo usar el comando de sudo apt install pgadmin4-desktop para comenzar la instalación.
 
+<img width="628" height="520" alt="image" src="https://github.com/user-attachments/assets/f10f01ae-5874-4add-83d6-7d73864b682f" />
+
 3. Verifica la conexión y accede a la lista de bases de datos.
+
+Tuve que añadir un nuevo servidor de esta forma.
+
+<img width="673" height="521" alt="image" src="https://github.com/user-attachments/assets/989deb32-d233-4dbd-b568-def1af22ce7f" />
+
+<img width="678" height="569" alt="image" src="https://github.com/user-attachments/assets/e00ef6d1-5027-4fd3-9394-211b9c626aee" />
+
+<img width="671" height="570" alt="image" src="https://github.com/user-attachments/assets/68d241d6-6424-4d5a-9933-9f19111ab075" />
 
 ### Paso 2: crear la base de datos EquitacionSuave
 
 1. En pgAdmin, crea la base de datos `EquitacionSuave` con `postgres` como propietario.
 
+<img width="666" height="587" alt="image" src="https://github.com/user-attachments/assets/93624815-1c0a-4d58-a2de-eab8602ed52b" />
+
+Como ya existe una con ese nombre, le puse un 2.
+
+<img width="683" height="554" alt="image" src="https://github.com/user-attachments/assets/931e93e6-e249-4a7c-b8fd-9e8046870e5f" />
+
 ### Paso 3: crear las tablas jinetes y caballos
 
 1. En la sección Schemas > public > Tables de pgAdmin, crea la tabla `jinetes` con los campos mencionados en el paso 2.
-2. Crea también la tabla `caballos` con los campos requeridos y la referencia a la tabla `jinetes`.
+
+<img width="681" height="606" alt="image" src="https://github.com/user-attachments/assets/a27746ea-3332-4ece-8dec-411ec8b08efc" />
+
+<img width="675" height="631" alt="image" src="https://github.com/user-attachments/assets/479da317-8a08-45f7-8dc3-a940d09ee20a" />
+
+<img width="618" height="580" alt="image" src="https://github.com/user-attachments/assets/aa5047f2-0774-4d4b-be30-a97ca4355c70" />
+
+<img width="682" height="536" alt="image" src="https://github.com/user-attachments/assets/90518228-2a91-465f-afee-e106d8d02d45" />
+
+<img width="1053" height="455" alt="image" src="https://github.com/user-attachments/assets/bc64d0b8-0e1c-422f-8d56-ef91ce2e6857" />
+
+3. Crea también la tabla `caballos` con los campos requeridos y la referencia a la tabla `jinetes`.
+
+<img width="901" height="448" alt="image" src="https://github.com/user-attachments/assets/5269e780-b757-4afa-b461-af618bff928a" />
+
+<img width="882" height="420" alt="image" src="https://github.com/user-attachments/assets/2ff6240f-3f2f-4b15-ae16-81d7a5b06f0c" />
 
 ### Paso 4: insertar y consultar datos
 
 1. Utiliza la herramienta de consulta (Query Tool) de pgAdmin para insertar y consultar datos en ambas tablas.
+
+<img width="471" height="590" alt="image" src="https://github.com/user-attachments/assets/51bf263b-aa1c-4ae2-8d0e-54669ff8a418" />
+
 
 ### Paso 5: crear y administrar usuarios y roles en pgAdmin
 
