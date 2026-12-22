@@ -9,7 +9,7 @@ colores = ["red", "orange", "gold", "green", "blue", "purple"]
 
 # Posición inicial
 turtle.penup()
-turtle.goto(-350, 50)
+turtle.goto(-300, 50)
 turtle.pendown()
 
 # Recorremos el nombre letra a letra
